@@ -94,3 +94,4 @@ public class CatalogTests {
         assertEquals("Не удалось перейти на страницу 18.", URL_PAGE_EIGHTEEN, actualUrl);
     }
 }
+
